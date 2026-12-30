@@ -1,0 +1,11 @@
+Copyright (c) 2026 Kyle Howells
+
+SPDX-License-Identifier: Apache-2.0 OR MIT
+
+You may use the original code in this repository under either the Apache
+License, Version 2.0 (LICENSE-APACHE) or the MIT License (LICENSE-MIT),
+at your option.
+
+The upstream LibreYOLO26 Python project and its model weights are licensed
+under Apache-2.0. Third-party materials retain their respective licenses
+and notices. See NOTICE and the attributions in README.md.
