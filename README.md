@@ -1,5 +1,7 @@
 # LibreYOLO26 Swift examples
 
+> **Model availability** — The Core ML uploads are pending. The Hugging Face links and download commands below will work once the models are public. In the meantime, [convert the original checkpoints locally](https://github.com/kylehowells/LibreYOLO26-Swift-Tools#convert-weights).
+
 Try the [Swift package](https://github.com/kylehowells/LibreYOLO26-Swift) on photos, camera frames, video files and Metal textures. The demo runs on iOS 17+ and macOS 14+. It bundles the nano object detector at build time and runs offline.
 
 [Run the demo](#run-the-demo) · [Benchmark an iOS device](#devicebench) · [Compare all 30 models](Benchmarks/Results/Comparison.md)
