@@ -1,7 +1,5 @@
 # LibreYOLO26 Swift examples
 
-> **Model availability** — The Core ML uploads are pending. The Hugging Face links and download commands below will work once the models are public. In the meantime, [convert the original checkpoints locally](https://github.com/kylehowells/LibreYOLO26-Swift-Tools#convert-weights).
-
 Try the [Swift package](https://github.com/kylehowells/LibreYOLO26-Swift) on photos, camera frames, video files and Metal textures. The demo runs on iOS 17+ and macOS 14+. It bundles the nano object detector at build time and runs offline.
 
 [Run the demo](#run-the-demo) · [Benchmark an iOS device](#devicebench) · [Compare all 30 models](Benchmarks/Results/Comparison.md)
@@ -32,7 +30,7 @@ See the [six task examples](https://github.com/kylehowells/LibreYOLO26-Swift#six
 
 ## DeviceBench
 
-To measure all six tasks on iOS, add the other [nano models](https://huggingface.co/collections/iky1e/libreyolo26) to the same `Models/` folder. Pose needs both the primary and keypoint packages. Run these commands from the repository root to download all seven packages.
+To measure all six tasks on iOS, add the other [nano models](https://huggingface.co/collections/iky1e/libreyolo26-6b351f58cccaaff2a3aeb7e7) to the same `Models/` folder. Pose needs both the primary and keypoint packages. Run these commands from the repository root to download all seven packages.
 
 ```bash
 for suffix in '' -obj365 -seg -pose -obb -cls; do
