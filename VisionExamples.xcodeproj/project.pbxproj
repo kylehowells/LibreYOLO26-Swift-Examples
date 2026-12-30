@@ -7,15 +7,19 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0015BAB6D5521A0E02DF09C9 /* LibreYOLO26n.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = 6E18226917D1750383A145DA /* LibreYOLO26n.mlpackage */; };
-		05AC202E4E54C16BDB10F150 /* LibreYOLO26n.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = 6E18226917D1750383A145DA /* LibreYOLO26n.mlpackage */; };
 		1AD49EC8590324631C0D130A /* Movie.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA889721F1433F8305B56EE0 /* Movie.swift */; };
 		1AD91EC8BE8DD2EAD460921F /* Metal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32A09A4480C6C6EA2C36AB4F /* Metal.swift */; };
 		38CAA8EBD88561B73C38814A /* Camera.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EC6AA23230BE19B565B8EB1 /* Camera.swift */; };
 		48811DC184829368E5A20164 /* Movie.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA889721F1433F8305B56EE0 /* Movie.swift */; };
 		580B62EF866D9B0FCD550205 /* Metal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32A09A4480C6C6EA2C36AB4F /* Metal.swift */; };
 		7D592C941EB25194DE3CBE20 /* VisionExamples.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6D469B698DBF673C59A3229 /* VisionExamples.swift */; };
+		A7320C941EB25194DE3CBE20 /* MacController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73229B698DBF673C59A3229 /* MacController.swift */; };
+		A7310C941EB25194DE3CBE20 /* VisionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73129B698DBF673C59A3229 /* VisionController.swift */; };
+		A7300C941EB25194DE3CBE20 /* PreviewCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73029B698DBF673C59A3229 /* PreviewCanvas.swift */; };
 		7FC99AB99294BC995FC92707 /* VisionExamples.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6D469B698DBF673C59A3229 /* VisionExamples.swift */; };
+		A7321AB99294BC995FC92707 /* MacController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73229B698DBF673C59A3229 /* MacController.swift */; };
+		A7311AB99294BC995FC92707 /* VisionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73129B698DBF673C59A3229 /* VisionController.swift */; };
+		A7301AB99294BC995FC92707 /* PreviewCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73029B698DBF673C59A3229 /* PreviewCanvas.swift */; };
 		87BF833BA1C68D3B653A1747 /* Camera.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EC6AA23230BE19B565B8EB1 /* Camera.swift */; };
 		A28840DC8BDB835E5694CEFE /* LibreYOLO26 in Frameworks */ = {isa = PBXBuildFile; productRef = 1D9747E041132BE715FF1B3E /* LibreYOLO26 */; };
 		C0394126E1434004CBFC10D9 /* LibreYOLO26 in Frameworks */ = {isa = PBXBuildFile; productRef = FC66B6AD7B4350BD4CF5A799 /* LibreYOLO26 */; };
@@ -24,10 +28,12 @@
 /* Begin PBXFileReference section */
 		32A09A4480C6C6EA2C36AB4F /* Metal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Metal.swift; sourceTree = "<group>"; };
 		3EC6AA23230BE19B565B8EB1 /* Camera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Camera.swift; sourceTree = "<group>"; };
-		6E18226917D1750383A145DA /* LibreYOLO26n.mlpackage */ = {isa = PBXFileReference; path = LibreYOLO26n.mlpackage; sourceTree = "<group>"; };
 		96976255F3544A8DDC67B58C /* VisionExamples.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VisionExamples.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A8A0FD0B89F1247E52B2D4C4 /* VisionExamples.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = VisionExamples.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D6D469B698DBF673C59A3229 /* VisionExamples.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionExamples.swift; sourceTree = "<group>"; };
+		A73229B698DBF673C59A3229 /* MacController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacController.swift; sourceTree = "<group>"; };
+		A73129B698DBF673C59A3229 /* VisionController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionController.swift; sourceTree = "<group>"; };
+		A73029B698DBF673C59A3229 /* PreviewCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewCanvas.swift; sourceTree = "<group>"; };
 		DA889721F1433F8305B56EE0 /* Movie.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Movie.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -55,6 +61,9 @@
 			isa = PBXGroup;
 			children = (
 				D6D469B698DBF673C59A3229 /* VisionExamples.swift */,
+				A73229B698DBF673C59A3229 /* MacController.swift */,
+				A73129B698DBF673C59A3229 /* VisionController.swift */,
+				A73029B698DBF673C59A3229 /* PreviewCanvas.swift */,
 			);
 			path = ImageInference;
 			sourceTree = "<group>";
@@ -85,10 +94,7 @@
 			sourceTree = "<group>";
 		};
 		6872AD7966A429F37B02840D /* Models */ = {
-			isa = PBXGroup;
-			children = (
-				6E18226917D1750383A145DA /* LibreYOLO26n.mlpackage */,
-			);
+			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Models;
 			sourceTree = "<group>";
 		};
@@ -117,6 +123,9 @@
 /* Begin PBXNativeTarget section */
 		7738B336B1929046284CC41E /* VisionExamples_macOS */ = {
 			isa = PBXNativeTarget;
+			fileSystemSynchronizedGroups = (
+				6872AD7966A429F37B02840D /* Models */,
+			);
 			buildConfigurationList = F5B20EF04025DD919FB41F64 /* Build configuration list for PBXNativeTarget "VisionExamples_macOS" */;
 			buildPhases = (
 				4A73E1B7717EA9E6742BF149 /* Sources */,
@@ -136,6 +145,9 @@
 		};
 		ED26AD29DD901DF384CEE919 /* VisionExamples_iOS */ = {
 			isa = PBXNativeTarget;
+			fileSystemSynchronizedGroups = (
+				6872AD7966A429F37B02840D /* Models */,
+			);
 			buildConfigurationList = 2C77D0409060BF7AE9440A35 /* Build configuration list for PBXNativeTarget "VisionExamples_iOS" */;
 			buildPhases = (
 				02DFC943D6E42B7263CF9BE3 /* Sources */,
@@ -193,10 +205,12 @@
 			buildActionMask = 2147483647;
 			files = (
 				87BF833BA1C68D3B653A1747 /* Camera.swift in Sources */,
-				0015BAB6D5521A0E02DF09C9 /* LibreYOLO26n.mlpackage in Sources */,
 				580B62EF866D9B0FCD550205 /* Metal.swift in Sources */,
 				1AD49EC8590324631C0D130A /* Movie.swift in Sources */,
 				7D592C941EB25194DE3CBE20 /* VisionExamples.swift in Sources */,
+				A7320C941EB25194DE3CBE20 /* MacController.swift in Sources */,
+				A7310C941EB25194DE3CBE20 /* VisionController.swift in Sources */,
+				A7300C941EB25194DE3CBE20 /* PreviewCanvas.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -205,10 +219,12 @@
 			buildActionMask = 2147483647;
 			files = (
 				38CAA8EBD88561B73C38814A /* Camera.swift in Sources */,
-				05AC202E4E54C16BDB10F150 /* LibreYOLO26n.mlpackage in Sources */,
 				1AD91EC8BE8DD2EAD460921F /* Metal.swift in Sources */,
 				48811DC184829368E5A20164 /* Movie.swift in Sources */,
 				7FC99AB99294BC995FC92707 /* VisionExamples.swift in Sources */,
+				A7321AB99294BC995FC92707 /* MacController.swift in Sources */,
+				A7311AB99294BC995FC92707 /* VisionController.swift in Sources */,
+				A7301AB99294BC995FC92707 /* PreviewCanvas.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -267,6 +283,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -410,6 +427,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;

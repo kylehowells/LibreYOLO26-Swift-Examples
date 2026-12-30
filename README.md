@@ -1,6 +1,6 @@
 # LibreYOLO26 Swift examples
 
-Try the [Swift package](https://github.com/kylehowells/LibreYOLO26-Swift) on photos, camera frames, video files and Metal textures. The demo runs on iOS 17+ and macOS 14+. It bundles the nano object detector at build time and runs offline.
+Try the [Swift package](https://github.com/kylehowells/LibreYOLO26-Swift) on photos, camera frames, video files and Metal textures. The demo uses UIKit on iOS 17+ and AppKit on macOS 14+. Xcode bundles the models you put in `Models/` so inference runs offline.
 
 [Run the demo](#run-the-demo) · [Benchmark an iOS device](#devicebench) · [Compare all 30 models](Benchmarks/Results/Comparison.md)
 
@@ -9,6 +9,10 @@ Try the [Swift package](https://github.com/kylehowells/LibreYOLO26-Swift) on pho
 1. Clone this repository and create a `Models` folder at its root.
 2. Download the complete [nano detector](https://huggingface.co/iky1e/LibreYOLO26n/tree/main) into `Models/LibreYOLO26n.mlpackage`. Keep the package directory intact.
 3. Open `VisionExamples.xcodeproj`. Xcode resolves the Swift package automatically. Choose **VisionExamples_macOS** or **VisionExamples_iOS** and press Run. Select a signing team for a device.
+
+For additional tasks and sizes, put the corresponding packages from the [model collection](https://huggingface.co/collections/iky1e/libreyolo26-6b351f58cccaaff2a3aeb7e7) in the same folder and rebuild. Pose requires both the pose and keypoint packages for the selected size.
+
+Use the arrows to cycle through installed models, or pick a task and size directly while the camera or video is running. **Photo**, **Metal** and **Video** each offer **Photo Library** and **Files**.
 
 With the Hugging Face CLI you can do the setup in Terminal.
 
@@ -21,8 +25,8 @@ open VisionExamples.xcodeproj
 
 | Action | What to try |
 |---|---|
-| [Image](ImageInference/) | Open a photo. The app applies its orientation, predicts with a CGImage and draws labels and boxes in the preview. |
-| [Metal](MetalIntegration/) | Choose a photo to pass a readable top-left Metal texture to the same detector. |
+| [Photo](ImageInference/) | Open a photo. The app applies its orientation and draws the selected model’s results in the preview. |
+| [Metal](MetalIntegration/) | Choose a photo to pass a readable top-left Metal texture to the selected model. |
 | [Video](VideoProcessing/) | Open a movie. The app applies its track transform and processes frames in order at inference speed, without audio. |
 | [Camera](LiveCamera/) | Grant access and hold an iPhone in portrait. A serial queue drops late frames. Stop waits for in-flight prediction before enabling the next action. |
 
